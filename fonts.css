@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "Miniver-Regular";
+    src: url(fonts/Miniver-Regular.ttf);
+}
+
+@font-face {
+    font-family: "stolzl_book";
+    src: url(fonts/stolzl_book.otf);
+}
+
+@font-face {
+    font-family: "stolzl_regular";
+    src: url(fonts/stolzl_regular.otf);
+}
+
+@font-face {
+        font-family: "stolzl_medium";
+
+    src: url(fonts/stolzl_medium.otf);
+}
+
+@font-face {
+    font-family: "stolzl_bold";
+    src: url(fonts/stolzl_bold.otf);
+}
